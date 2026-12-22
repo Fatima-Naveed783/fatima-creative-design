@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Sample promotional web banner concept in warm cream, beige, chocolate brown, and gold">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5EFE5"/>
+      <stop offset="55%" stop-color="#E8D8C5"/>
+      <stop offset="100%" stop-color="#DECAAF"/>
+    </linearGradient>
+    <linearGradient id="cardDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A3426"/>
+      <stop offset="100%" stop-color="#3D2B20"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4B57B"/>
+      <stop offset="50%" stop-color="#B7955B"/>
+      <stop offset="100%" stop-color="#9B7C47"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#3D2B20" flood-opacity="0.16"/>
+    </filter>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#3D2B20" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Studio backdrop -->
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <!-- Subtle architectural window light stripes -->
+  <polygon points="0,0 420,0 160,900 0,900" fill="#FFFFFF" opacity="0.22"/>
+  <polygon points="560,0 740,0 480,900 300,900" fill="#FFFFFF" opacity="0.14"/>
+  <circle cx="1060" cy="140" r="220" fill="none" stroke="#B7955B" stroke-width="1.2" opacity="0.32"/>
+  <circle cx="120" cy="820" r="180" fill="none" stroke="#65452F" stroke-width="1" opacity="0.16"/>
+
+  <!-- Main horizontal web banner board -->
+  <g filter="url(#shadow)">
+    <rect x="130" y="190" width="940" height="440" rx="16" fill="#FAF6F0" stroke="url(#goldGrad)" stroke-width="1.8"/>
+    <!-- Top browser chrome bar -->
+    <rect x="130" y="190" width="940" height="46" rx="16" fill="#EFE4D5"/>
+    <rect x="130" y="216" width="940" height="20" fill="#EFE4D5"/>
+    <circle cx="164" cy="213" r="6" fill="#B7955B" opacity="0.7"/>
+    <circle cx="186" cy="213" r="6" fill="#65452F" opacity="0.35"/>
+    <circle cx="208" cy="213" r="6" fill="#65452F" opacity="0.2"/>
+    <rect x="246" y="206" width="520" height="14" rx="7" fill="#FAF6F0"/>
+
+    <!-- Banner inner layout -->
+    <rect x="166" y="268" width="868" height="326" rx="8" fill="url(#cardDark)"/>
+    <!-- Gold hairline frame inside banner -->
+    <rect x="184" y="286" width="832" height="290" rx="4" fill="none" stroke="#B7955B" stroke-width="1.2" opacity="0.55"/>
+
+    <!-- Left abstract headline bars -->
+    <rect x="234" y="346" width="110" height="7" rx="3.5" fill="#B7955B"/>
+    <rect x="234" y="376" width="320" height="24" rx="4" fill="#F5EFE5"/>
+    <rect x="234" y="414" width="248" height="24" rx="4" fill="#E8D8C5" opacity="0.88"/>
+    <rect x="234" y="460" width="290" height="10" rx="5" fill="#F5EFE5" opacity="0.45"/>
+    <rect x="234" y="480" width="225" height="10" rx="5" fill="#F5EFE5" opacity="0.35"/>
+    <!-- CTA Pill -->
+    <rect x="234" y="514" width="144" height="36" rx="18" fill="url(#goldGrad)"/>
+    <rect x="268" y="529" width="76" height="6" rx="3" fill="#FAF6F0"/>
+
+    <!-- Right decorative arch composition -->
+    <path d="M680 576 V410 A120 120 0 0 1 920 410 V576 Z" fill="#E8D8C5"/>
+    <path d="M708 576 V422 A92 92 0 0 1 892 422 V576 Z" fill="#C9B093"/>
+    <circle cx="800" cy="404" r="46" fill="url(#goldGrad)" opacity="0.9"/>
+    <path d="M716 576 Q800 470 884 576 Z" fill="#65452F" opacity="0.72"/>
+  </g>
+
+  <!-- Floating vertical promotional ad card -->
+  <g filter="url(#softShadow)">
+    <rect x="768" y="510" width="268" height="260" rx="12" fill="#FFFFFF" stroke="#B7955B" stroke-width="1.4"/>
+    <rect x="786" y="528" width="232" height="150" rx="6" fill="#E8D8C5"/>
+    <path d="M846 678 V606 A56 56 0 0 1 958 606 V678 Z" fill="#65452F" opacity="0.88"/>
+    <circle cx="902" cy="596" r="24" fill="url(#goldGrad)"/>
+    <rect x="786" y="696" width="140" height="12" rx="4" fill="#3D2B20" opacity="0.8"/>
+    <rect x="786" y="718" width="190" height="8" rx="4" fill="#65452F" opacity="0.3"/>
+    <rect x="786" y="736" width="96" height="18" rx="9" fill="#B7955B" opacity="0.85"/>
+  </g>
+
+  <!-- Floating minimal square display card bottom-left -->
+  <g filter="url(#softShadow)">
+    <rect x="164" y="560" width="214" height="206" rx="12" fill="#FAF6F0" stroke="#B7955B" stroke-width="1.3"/>
+    <rect x="186" y="582" width="170" height="106" rx="6" fill="#65452F"/>
+    <circle cx="271" cy="635" r="32" fill="none" stroke="#CDAE78" stroke-width="1.5"/>
+    <circle cx="271" cy="635" r="14" fill="url(#goldGrad)"/>
+    <rect x="186" y="704" width="120" height="10" rx="4" fill="#3D2B20" opacity="0.78"/>
+    <rect x="186" y="724" width="154" height="8" rx="4" fill="#65452F" opacity="0.3"/>
+    <rect x="186" y="740" width="84" height="8" rx="4" fill="#B7955B" opacity="0.7"/>
+  </g>
+</svg>

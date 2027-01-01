@@ -169,31 +169,37 @@
       contact.email && !String(contact.email).toUpperCase().includes("YOUR_EMAIL_HERE");
     const hasIg = Boolean(contact.instagramUrl && contact.instagramUrl.trim());
 
-    // Email display & links (opens Gmail compose directly)
+    // Email display & links (desktop: Gmail Web Compose; mobile: native Gmail/Mail app via mailto:)
+    const isMobileDevice =
+      /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || "") ||
+      window.matchMedia("(max-width: 820px)").matches;
+    const emailHref = hasEmail
+      ? isMobileDevice
+        ? `mailto:${contact.email}`
+        : `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contact.email)}`
+      : "contact.html#contact-form";
+
+    const applyEmailLink = (el) => {
+      el.setAttribute("href", emailHref);
+      if (hasEmail && !isMobileDevice) {
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener noreferrer");
+      } else {
+        el.removeAttribute("target");
+        el.removeAttribute("rel");
+      }
+    };
+
     document.querySelectorAll("[data-config-email]").forEach((el) => {
       el.textContent = contact.email || "YOUR_EMAIL_HERE@example.com";
       if (el.tagName === "A") {
-        if (hasEmail) {
-          el.setAttribute(
-            "href",
-            `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contact.email)}`
-          );
-          el.setAttribute("target", "_blank");
-          el.setAttribute("rel", "noopener noreferrer");
-        } else {
-          el.setAttribute("href", "contact.html#contact-form");
-        }
+        applyEmailLink(el);
       }
     });
 
     document.querySelectorAll("[data-config-email-link]").forEach((el) => {
       if (hasEmail) {
-        el.setAttribute(
-          "href",
-          `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contact.email)}`
-        );
-        el.setAttribute("target", "_blank");
-        el.setAttribute("rel", "noopener noreferrer");
+        applyEmailLink(el);
       }
     });
 

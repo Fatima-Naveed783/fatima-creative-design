@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
      ------------------------------------------------------------------------ */
   contact: {
     // Real studio email address (clicking opens Gmail compose directly)
-    email: "fn0890647@gmail.com",
+    email: "fatimacreativedesign.it@gmail.com",
     emailNote: "",
 
     // WhatsApp number in international format with digits ONLY (no +, spaces, or dashes)

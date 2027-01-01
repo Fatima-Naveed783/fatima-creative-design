@@ -1786,6 +1786,8 @@ h4 {
   color: var(--gold-light);
   border-bottom: 1px solid rgba(205, 174, 120, 0.45);
   padding-bottom: 3px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   word-break: break-word;
 }
 
